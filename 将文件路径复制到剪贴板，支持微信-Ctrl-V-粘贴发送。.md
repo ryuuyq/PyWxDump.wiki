@@ -1,4 +1,4 @@
-
+```python
 import win32clipboard
 def copy_files_to_clipboard000(file_paths):
     """
@@ -28,3 +28,4 @@ def copy_files_to_clipboard000(file_paths):
     win32clipboard.CloseClipboard()
 
     print("✅ 文件路径已复制到剪贴板，可在微信 Ctrl+V 粘贴发送。")
+```
